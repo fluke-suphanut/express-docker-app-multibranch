@@ -1,5 +1,7 @@
 # express-docker-app-multibranch
 
+![Banner: a railway splits into two tracks, each with a container car, and the lower track ends at a barrier gate](docs/banner.png)
+
 A TypeScript Express API with a Jenkins multibranch pipeline and a GitHub Actions workflow for branch-based deploy and rollback.
 
 Portfolio: https://suphanut.pages.dev
