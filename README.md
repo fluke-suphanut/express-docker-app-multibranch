@@ -127,7 +127,6 @@ curl http://localhost:3001/api/health     # DEV container
 | `package.json`, `package-lock.json` | Dependencies and scripts: `build`, `start`, `start:ts`, `test`. |
 | `tsconfig.json`, `jest.config.js` | TypeScript and Jest settings. |
 | `.dockerignore`, `.gitignore` | Files left out of the Docker build context and of Git. |
-| `docs/banner.png` | Banner image (not shown in this README). |
 
 ## Testing & Evaluation
 
